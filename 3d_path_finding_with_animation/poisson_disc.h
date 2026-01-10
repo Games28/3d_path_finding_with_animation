@@ -5,7 +5,7 @@
 #include <vector>
 
 //https://www.youtube.com/watch?v=7WcmyxyFO7o
-std::vector<olc::vf2d> poissonDiscSample(const cmn::AABB& box, float rad) {
+std::vector<olc::vf2d> poissonDiscSample(const cmn::AABB2& box, float rad) {
 	//determine spacing
 	float cell_size=rad/std::sqrt(2);
 	int w=1+(box.max.x-box.min.x)/cell_size;

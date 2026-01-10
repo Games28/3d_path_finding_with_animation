@@ -9,7 +9,7 @@ constexpr float Pi=3.1415927f;
 #include "aabb.h"
 #include "utils.h"
 namespace cmn {
-	using AABB=AABB_generic<olc::vf2d>;
+	using AABB2=AABB_generic<olc::vf2d>;
 
 	olc::vf2d polar(float rad, float angle) {
 		return polar_generic<olc::vf2d>(rad, angle);
